@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-11-28T19:29:40.468Z",
+  "parties": 3,
+  "cities": 2,
+  "countries": 2,
+  "places": [
+    {
+      "city": "Bogotá",
+      "country": "Colombia",
+      "lat": 4.6534,
+      "lng": -74.0836,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Prueba",
+          "url": "https://luma.com/book-qurj",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "lat": 52.3731,
+      "lng": 4.8925,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Test",
+          "url": "https://luma.com/book-uiga",
+          "invite_only": false
+        },
+        {
+          "title": "Four Ways launch party hosted by Tester",
+          "url": "https://luma.com/book-p6ef",
+          "invite_only": true
+        }
+      ]
+    }
+  ]
+}
