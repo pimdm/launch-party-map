@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-01T13:30:21.177Z",
-  "parties": 2,
-  "cities": 2,
-  "countries": 2,
+  "updated_at": "2026-12-01T13:30:26.798Z",
+  "parties": 4,
+  "cities": 4,
+  "countries": 3,
   "places": [
+    {
+      "type": "city",
+      "city": "Leverkusen",
+      "country": "Germany",
+      "lat": 51.0325,
+      "lng": 6.9881,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Hannah",
+          "url": "https://luma.com/book-487v",
+          "invite_only": true
+        }
+      ]
+    },
     {
       "type": "city",
       "city": "Stuttgart",
@@ -30,6 +44,22 @@
         {
           "title": "Four Ways launch party hosted by Pim",
           "url": "https://luma.com/book-cp76",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Murfreesboro",
+      "country": "United States",
+      "lat": 35.8906,
+      "lng": -86.421,
+      "venue": "2318 Riverview Dr",
+      "address": "2318 Riverview Dr, Murfreesboro, TN 37129, USA",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Tim",
+          "url": "https://luma.com/book-j1lm",
           "invite_only": false
         }
       ]
