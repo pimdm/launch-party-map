@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T21:00:54.863Z",
-  "parties": 4,
-  "cities": 4,
-  "countries": 3,
+  "updated_at": "2026-12-01T21:01:00.506Z",
+  "parties": 5,
+  "cities": 5,
+  "countries": 4,
   "places": [
     {
       "type": "city",
@@ -45,6 +45,20 @@
           "title": "Four Ways launch party hosted by Pim",
           "url": "https://luma.com/book-cp76",
           "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "London",
+      "country": "United Kingdom",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Tessa",
+          "url": "https://luma.com/book-96mk",
+          "invite_only": true
         }
       ]
     },
