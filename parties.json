@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-11-30T20:15:13.870Z",
-  "parties": 1,
-  "cities": 1,
-  "countries": 1,
+  "updated_at": "2026-12-01T09:39:44.707Z",
+  "parties": 2,
+  "cities": 2,
+  "countries": 2,
   "places": [
+    {
+      "type": "city",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "lat": 48.7784,
+      "lng": 9.18,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Jochen",
+          "url": "https://luma.com/book-x8sq",
+          "invite_only": false
+        }
+      ]
+    },
     {
       "type": "venue",
       "city": "Alphen-Chaam",
