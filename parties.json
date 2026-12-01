@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:01:00.506Z",
+  "updated_at": "2026-12-01T21:08:19.697Z",
   "parties": 5,
   "cities": 5,
   "countries": 4,
@@ -34,16 +34,16 @@
     },
     {
       "type": "venue",
-      "city": "Alphen-Chaam",
+      "city": "Breda",
       "country": "Netherlands",
-      "lat": 51.5375,
-      "lng": 4.807,
-      "venue": "Cauwelaerseweg 4A",
-      "address": "Cauwelaerseweg 4A, 4858 RH Netherlands",
+      "lat": 51.5822,
+      "lng": 4.7769,
+      "venue": "Nieuwe Ginnekenstraat 18B",
+      "address": "Nieuwe Ginnekenstraat 18B, 4811 NR Breda, Netherlands",
       "parties": [
         {
-          "title": "Four Ways launch party hosted by Pim",
-          "url": "https://luma.com/book-cp76",
+          "title": "Four Ways launch party hosted by Corporate Rebels",
+          "url": "https://luma.com/book-ovww",
           "invite_only": false
         }
       ]
