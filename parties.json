@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T07:00:33.408Z",
-  "parties": 5,
-  "cities": 5,
+  "updated_at": "2026-12-02T07:00:37.173Z",
+  "parties": 6,
+  "cities": 6,
   "countries": 4,
   "places": [
     {
@@ -58,6 +58,22 @@
         {
           "title": "Four Ways launch party hosted by Tessa",
           "url": "https://luma.com/book-96mk",
+          "invite_only": true
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Penrith",
+      "country": "United Kingdom",
+      "lat": 54.7152,
+      "lng": -2.943,
+      "venue": "Lane Ends",
+      "address": "Lane Ends, P384+3Q, Penrith CA11 0XY, UK",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by S A Partners",
+          "url": "https://luma.com/book-4who",
           "invite_only": true
         }
       ]
