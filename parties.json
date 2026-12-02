@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T16:00:35.449Z",
-  "parties": 6,
-  "cities": 6,
+  "updated_at": "2026-12-02T16:15:21.390Z",
+  "parties": 7,
+  "cities": 7,
   "countries": 4,
   "places": [
     {
@@ -90,6 +90,20 @@
         {
           "title": "Four Ways launch party hosted by Tim",
           "url": "https://luma.com/book-j1lm",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Washington",
+      "country": "United States",
+      "lat": 38.8951,
+      "lng": -77.0364,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Eleccion",
+          "url": "https://luma.com/book-32rp",
           "invite_only": false
         }
       ]
