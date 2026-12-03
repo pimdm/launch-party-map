@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T16:00:56.689Z",
-  "parties": 9,
-  "cities": 9,
-  "countries": 6,
+  "updated_at": "2026-12-03T16:01:10.414Z",
+  "parties": 10,
+  "cities": 10,
+  "countries": 7,
   "places": [
     {
       "type": "venue",
@@ -74,6 +74,20 @@
         {
           "title": "Four Ways launch party hosted by Corporate Rebels",
           "url": "https://luma.com/book-ovww",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Bern",
+      "country": "Switzerland",
+      "lat": 46.9485,
+      "lng": 7.4522,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Peerdom",
+          "url": "https://luma.com/book-sqxx",
           "invite_only": false
         }
       ]
