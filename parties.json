@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T08:00:52.084Z",
-  "parties": 7,
-  "cities": 7,
-  "countries": 4,
+  "updated_at": "2026-12-03T08:16:38.434Z",
+  "parties": 8,
+  "cities": 8,
+  "countries": 5,
   "places": [
     {
       "type": "city",
@@ -28,6 +28,20 @@
         {
           "title": "Four Ways launch party hosted by Jochen",
           "url": "https://luma.com/book-x8sq",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6769,
+      "lng": 139.7639,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Rebel Cell Japan",
+          "url": "https://luma.com/book-5nbu",
           "invite_only": false
         }
       ]
