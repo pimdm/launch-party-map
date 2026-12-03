@@ -1,9 +1,25 @@
 {
-  "updated_at": "2026-12-03T11:00:45.516Z",
-  "parties": 8,
-  "cities": 8,
-  "countries": 5,
+  "updated_at": "2026-12-03T11:00:49.998Z",
+  "parties": 9,
+  "cities": 9,
+  "countries": 6,
   "places": [
+    {
+      "type": "venue",
+      "city": "Melbourne",
+      "country": "Australia",
+      "lat": -37.8143,
+      "lng": 144.9725,
+      "venue": "Level 3/75-77 Flinders Ln",
+      "address": "Level 3/75-77 Flinders Ln, Melbourne VIC 3000, Australia",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Nation Partners",
+          "url": "https://luma.com/book-m4x3",
+          "invite_only": false
+        }
+      ]
+    },
     {
       "type": "city",
       "city": "Leverkusen",
