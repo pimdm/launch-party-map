@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T14:30:35.513Z",
-  "parties": 11,
-  "cities": 11,
-  "countries": 8,
+  "updated_at": "2026-12-04T14:30:44.362Z",
+  "parties": 12,
+  "cities": 12,
+  "countries": 9,
   "places": [
     {
       "type": "venue",
@@ -16,6 +16,20 @@
         {
           "title": "Four Ways launch party hosted by Nation Partners",
           "url": "https://luma.com/book-m4x3",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Itu",
+      "country": "Brazil",
+      "lat": -23.2638,
+      "lng": -47.2998,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Rebeldes Corporativos Brasil",
+          "url": "https://luma.com/book-6sn3",
           "invite_only": false
         }
       ]
