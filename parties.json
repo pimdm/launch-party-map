@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T11:00:39.818Z",
-  "parties": 10,
-  "cities": 10,
-  "countries": 7,
+  "updated_at": "2026-12-04T11:15:20.308Z",
+  "parties": 11,
+  "cities": 11,
+  "countries": 8,
   "places": [
     {
       "type": "venue",
@@ -45,6 +45,20 @@
           "title": "Four Ways launch party hosted by Jochen",
           "url": "https://luma.com/book-x8sq",
           "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Milan",
+      "country": "Italy",
+      "lat": 45.4642,
+      "lng": 9.1896,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Ana Maria",
+          "url": "https://luma.com/book-5lcb",
+          "invite_only": true
         }
       ]
     },
