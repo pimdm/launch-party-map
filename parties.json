@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:45:45.213Z",
+  "updated_at": "2026-12-04T13:45:49.058Z",
   "parties": 11,
   "cities": 11,
   "countries": 8,
@@ -114,7 +114,7 @@
       "lng": -0.1278,
       "parties": [
         {
-          "title": "Four Ways launch party hosted by Tessa",
+          "title": "Four Ways launch party hosted by Equal Experts",
           "url": "https://luma.com/book-96mk",
           "invite_only": true
         }
