@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T15:45:41.626Z",
-  "parties": 12,
-  "cities": 12,
+  "updated_at": "2026-12-04T15:45:45.500Z",
+  "parties": 13,
+  "cities": 13,
   "countries": 9,
   "places": [
     {
@@ -30,6 +30,22 @@
         {
           "title": "Four Ways launch party hosted by Rebeldes Corporativos Brasil",
           "url": "https://luma.com/book-6sn3",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Berlin",
+      "country": "Germany",
+      "lat": 52.5203,
+      "lng": 13.4238,
+      "venue": "MOKKA*MILCH",
+      "address": "MOKKA*MILCH, Karl-Marx-Allee 35, 10178 Berlin, Germany",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by MOKKA*MILCH",
+          "url": "https://luma.com/book-x2ep",
           "invite_only": false
         }
       ]
