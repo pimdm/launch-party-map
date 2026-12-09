@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T21:45:34.417Z",
-  "parties": 14,
-  "cities": 14,
+  "updated_at": "2026-12-09T21:45:37.897Z",
+  "parties": 15,
+  "cities": 15,
   "countries": 9,
   "places": [
     {
@@ -103,6 +103,22 @@
           "title": "Four Ways launch party hosted by Rebel Cell Japan",
           "url": "https://luma.com/book-5nbu",
           "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Amersfoort",
+      "country": "Netherlands",
+      "lat": 52.192,
+      "lng": 5.4073,
+      "venue": "Euroweg 20",
+      "address": "Euroweg 20, 3825 HD Amersfoort, Netherlands",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Enrise",
+          "url": "https://luma.com/book-ps5n",
+          "invite_only": true
         }
       ]
     },
