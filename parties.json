@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T10:30:38.117Z",
-  "parties": 13,
-  "cities": 13,
+  "updated_at": "2026-12-09T10:30:42.143Z",
+  "parties": 14,
+  "cities": 14,
   "countries": 9,
   "places": [
     {
@@ -132,6 +132,22 @@
         {
           "title": "Four Ways launch party hosted by Peerdom",
           "url": "https://luma.com/book-sqxx",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "St. Gallen",
+      "country": "Switzerland",
+      "lat": 47.4206,
+      "lng": 9.3647,
+      "venue": "Kaffee Otmar",
+      "address": "Kaffee Otmar, Büchelstrasse 6, 9000 St. Gallen, Switzerland",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Robert",
+          "url": "https://luma.com/book-6cew",
           "invite_only": false
         }
       ]
