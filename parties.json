@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T10:00:39.267Z",
-  "parties": 15,
-  "cities": 15,
-  "countries": 9,
+  "updated_at": "2026-12-10T10:00:44.517Z",
+  "parties": 16,
+  "cities": 16,
+  "countries": 10,
   "places": [
     {
       "type": "venue",
@@ -17,6 +17,20 @@
           "title": "Four Ways launch party hosted by Nation Partners",
           "url": "https://luma.com/book-m4x3",
           "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Brussels",
+      "country": "Belgium",
+      "lat": 50.8467,
+      "lng": 4.3525,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Butterfly and co",
+          "url": "https://luma.com/book-e58u",
+          "invite_only": true
         }
       ]
     },
