@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T21:45:55.130Z",
-  "parties": 16,
-  "cities": 16,
+  "updated_at": "2026-12-10T21:45:58.986Z",
+  "parties": 17,
+  "cities": 17,
   "countries": 10,
   "places": [
     {
@@ -208,6 +208,22 @@
         {
           "title": "Four Ways launch party hosted by S A Partners",
           "url": "https://luma.com/book-4who",
+          "invite_only": true
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Covington",
+      "country": "United States",
+      "lat": 39.0902,
+      "lng": -84.5099,
+      "venue": "100 E Rivercenter Blvd #100",
+      "address": "100 E Rivercenter Blvd #100, Covington, KY 41011, USA",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Impact* PBC",
+          "url": "https://luma.com/book-fwu1",
           "invite_only": true
         }
       ]
