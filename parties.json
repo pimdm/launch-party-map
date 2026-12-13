@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13T16:45:53.232Z",
-  "parties": 17,
-  "cities": 17,
-  "countries": 10,
+  "updated_at": "2026-12-13T16:45:56.671Z",
+  "parties": 18,
+  "cities": 18,
+  "countries": 11,
   "places": [
     {
       "type": "venue",
@@ -44,6 +44,22 @@
         {
           "title": "Four Ways launch party hosted by Rebeldes Corporativos Brasil",
           "url": "https://luma.com/book-6sn3",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "North Vancouver",
+      "country": "Canada",
+      "lat": 49.3026,
+      "lng": -123.0329,
+      "venue": "TDB Auto Body Shop",
+      "address": "TDB Auto Body Shop, 1468 Columbia St, North Vancouver, BC V7J 1A2, Canada",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Terrace Leadership Group Inc.",
+          "url": "https://luma.com/book-60pi",
           "invite_only": false
         }
       ]
