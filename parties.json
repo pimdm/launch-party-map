@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T14:01:06.622Z",
-  "parties": 23,
-  "cities": 23,
+  "updated_at": "2026-12-14T14:15:49.398Z",
+  "parties": 24,
+  "cities": 24,
   "countries": 15,
   "places": [
     {
@@ -266,6 +266,22 @@
         {
           "title": "Four Ways launch party hosted by Twero Innovation Academy",
           "url": "https://luma.com/book-5pf7",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Palabek",
+      "country": "Uganda",
+      "lat": 3.4361,
+      "lng": 32.5839,
+      "venue": "Palabek",
+      "address": "Palabek, Uganda",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Community",
+          "url": "https://luma.com/book-vynx",
           "invite_only": false
         }
       ]
