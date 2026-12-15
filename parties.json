@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T11:45:47.546Z",
-  "parties": 24,
+  "updated_at": "2026-12-15T11:45:51.161Z",
+  "parties": 25,
   "cities": 24,
   "countries": 15,
   "places": [
@@ -266,6 +266,22 @@
         {
           "title": "Four Ways launch party hosted by Twero Innovation Academy",
           "url": "https://luma.com/book-5pf7",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Kampala",
+      "country": "Uganda",
+      "lat": 0.3677,
+      "lng": 32.6404,
+      "venue": "Bidi Foundation",
+      "address": "Bidi Foundation, Kampala, Uganda",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Sina Loketa",
+          "url": "https://luma.com/book-l808",
           "invite_only": false
         }
       ]
