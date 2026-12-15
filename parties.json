@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-15T15:00:36.940Z",
-  "parties": 25,
-  "cities": 24,
-  "countries": 15,
+  "updated_at": "2026-12-15T15:15:24.750Z",
+  "parties": 26,
+  "cities": 25,
+  "countries": 16,
   "places": [
+    {
+      "type": "city",
+      "city": "Córdoba",
+      "country": "Argentina",
+      "lat": -31.4167,
+      "lng": -64.1834,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by FABRICA SOCIAL TECHO",
+          "url": "https://luma.com/book-dgov",
+          "invite_only": false
+        }
+      ]
+    },
     {
       "type": "venue",
       "city": "Melbourne",
