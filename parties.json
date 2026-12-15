@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T09:45:43.015Z",
-  "parties": 23,
-  "cities": 23,
+  "updated_at": "2026-12-15T09:45:46.589Z",
+  "parties": 24,
+  "cities": 24,
   "countries": 15,
   "places": [
     {
@@ -144,6 +144,22 @@
         {
           "title": "Four Ways launch party hosted by Rebel Cell Japan",
           "url": "https://luma.com/book-5nbu",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "'s-Hertogenbosch",
+      "country": "Netherlands",
+      "lat": 51.6853,
+      "lng": 5.2926,
+      "venue": "Lekkerbeetjesstraat 8",
+      "address": "Lekkerbeetjesstraat 8, 5211 AL 's-Hertogenbosch, Netherlands",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Team Rockstars IT",
+          "url": "https://luma.com/book-dcoy",
           "invite_only": false
         }
       ]
