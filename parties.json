@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T23:00:41.193Z",
-  "parties": 26,
-  "cities": 25,
+  "updated_at": "2026-12-16T23:00:46.888Z",
+  "parties": 27,
+  "cities": 26,
   "countries": 16,
   "places": [
     {
@@ -359,6 +359,20 @@
           "title": "Four Ways launch party hosted by Impact* PBC",
           "url": "https://luma.com/book-fwu1",
           "invite_only": true
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Gulfport",
+      "country": "United States",
+      "lat": 30.3674,
+      "lng": -89.0928,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Gulf Works Lab",
+          "url": "https://luma.com/book-ffz7",
+          "invite_only": false
         }
       ]
     },
