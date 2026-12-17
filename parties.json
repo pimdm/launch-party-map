@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:30:28.733Z",
+  "updated_at": "2026-12-17T06:37:20.286Z",
   "parties": 28,
   "cities": 27,
   "countries": 16,
@@ -77,13 +77,11 @@
       ]
     },
     {
-      "type": "venue",
+      "type": "city",
       "city": "North Vancouver",
       "country": "Canada",
-      "lat": 49.3026,
-      "lng": -123.0329,
-      "venue": "TDB Auto Body Shop",
-      "address": "TDB Auto Body Shop, 1468 Columbia St, North Vancouver, BC V7J 1A2, Canada",
+      "lat": 49.3206,
+      "lng": -123.0738,
       "parties": [
         {
           "title": "Four Ways launch party hosted by Terrace Leadership Group Inc.",
