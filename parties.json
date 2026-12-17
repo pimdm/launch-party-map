@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T04:45:43.775Z",
-  "parties": 27,
-  "cities": 26,
+  "updated_at": "2026-12-17T04:45:48.529Z",
+  "parties": 28,
+  "cities": 27,
   "countries": 16,
   "places": [
     {
@@ -359,6 +359,20 @@
           "title": "Four Ways launch party hosted by Impact* PBC",
           "url": "https://luma.com/book-fwu1",
           "invite_only": true
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Fort Worth",
+      "country": "United States",
+      "lat": 32.7532,
+      "lng": -97.3327,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by No (for now)",
+          "url": "https://luma.com/book-h148",
+          "invite_only": false
         }
       ]
     },
