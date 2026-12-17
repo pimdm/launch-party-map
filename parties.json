@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:00:41.559Z",
+  "updated_at": "2026-12-17T01:23:09.626Z",
   "parties": 27,
   "cities": 26,
   "countries": 16,
@@ -363,20 +363,6 @@
       ]
     },
     {
-      "type": "city",
-      "city": "Gulfport",
-      "country": "United States",
-      "lat": 30.3674,
-      "lng": -89.0928,
-      "parties": [
-        {
-          "title": "Four Ways launch party hosted by Gulf Works Lab",
-          "url": "https://luma.com/book-ffz7",
-          "invite_only": false
-        }
-      ]
-    },
-    {
       "type": "venue",
       "city": "Murfreesboro",
       "country": "United States",
@@ -388,6 +374,20 @@
         {
           "title": "Four Ways launch party hosted by Tim",
           "url": "https://luma.com/book-j1lm",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "St. Petersburg",
+      "country": "United States",
+      "lat": 27.7712,
+      "lng": -82.634,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Gulf Works Lab",
+          "url": "https://luma.com/book-ffz7",
           "invite_only": false
         }
       ]
