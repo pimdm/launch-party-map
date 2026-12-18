@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T08:15:37.473Z",
-  "parties": 28,
-  "cities": 27,
-  "countries": 16,
+  "updated_at": "2026-12-18T05:15:39.846Z",
+  "parties": 30,
+  "cities": 29,
+  "countries": 17,
   "places": [
     {
       "type": "city",
@@ -134,6 +134,20 @@
     },
     {
       "type": "city",
+      "city": "Jaipur",
+      "country": "India",
+      "lat": 26.9155,
+      "lng": 75.819,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Vaibhav Global Limited",
+          "url": "https://luma.com/book-7efc",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
       "city": "Milan",
       "country": "Italy",
       "lat": 45.4642,
@@ -246,6 +260,22 @@
         {
           "title": "Four Ways launch party hosted by Peerdom",
           "url": "https://luma.com/book-sqxx",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Lichtensteig",
+      "country": "Switzerland",
+      "lat": 47.3242,
+      "lng": 9.0878,
+      "venue": "Postgasse 1",
+      "address": "Postgasse 1, 9620 Lichtensteig, Switzerland",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Group",
+          "url": "https://luma.com/book-j5m5",
           "invite_only": false
         }
       ]
