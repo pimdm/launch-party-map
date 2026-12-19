@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:15:39.846Z",
-  "parties": 30,
-  "cities": 29,
+  "updated_at": "2026-12-19T12:15:39.423Z",
+  "parties": 31,
+  "cities": 30,
   "countries": 17,
   "places": [
     {
@@ -292,6 +292,20 @@
         {
           "title": "Four Ways launch party hosted by Robert",
           "url": "https://luma.com/book-6cew",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "lat": 47.3744,
+      "lng": 8.541,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Monika",
+          "url": "https://luma.com/book-lhpy",
           "invite_only": false
         }
       ]
