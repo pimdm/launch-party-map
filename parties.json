@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T12:15:39.423Z",
-  "parties": 31,
-  "cities": 30,
-  "countries": 17,
+  "updated_at": "2026-12-19T18:15:27.892Z",
+  "parties": 32,
+  "cities": 31,
+  "countries": 18,
   "places": [
     {
       "type": "city",
@@ -100,6 +100,22 @@
         {
           "title": "Four Ways launch party hosted by Congo Innovation Academy",
           "url": "https://luma.com/book-5gwu",
+          "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "venue",
+      "city": "Odense",
+      "country": "Denmark",
+      "lat": 55.4017,
+      "lng": 10.3872,
+      "venue": "Østre Stationsvej 27",
+      "address": "Østre Stationsvej 27, 5000 Odense, Denmark",
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Ali",
+          "url": "https://luma.com/book-g0ag",
           "invite_only": false
         }
       ]
