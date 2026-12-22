@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:15:27.892Z",
+  "updated_at": "2026-12-22T04:15:26.732Z",
   "parties": 32,
   "cities": 31,
   "countries": 18,
@@ -114,7 +114,7 @@
       "address": "Østre Stationsvej 27, 5000 Odense, Denmark",
       "parties": [
         {
-          "title": "Four Ways launch party hosted by Ali",
+          "title": "Four Ways launch party hosted by HR-ON",
           "url": "https://luma.com/book-g0ag",
           "invite_only": false
         }
