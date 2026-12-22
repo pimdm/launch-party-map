@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T06:15:39.082Z",
-  "parties": 33,
-  "cities": 32,
-  "countries": 18,
+  "updated_at": "2026-12-22T09:15:36.478Z",
+  "parties": 34,
+  "cities": 33,
+  "countries": 19,
   "places": [
     {
       "type": "city",
@@ -385,6 +385,20 @@
           "title": "Four Ways launch party hosted by Community",
           "url": "https://luma.com/book-vynx",
           "invite_only": false
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
+      "lat": 24.4538,
+      "lng": 54.3774,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Company",
+          "url": "https://luma.com/book-y296",
+          "invite_only": true
         }
       ]
     },
