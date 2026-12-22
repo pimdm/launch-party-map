@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T04:15:26.732Z",
-  "parties": 32,
-  "cities": 31,
+  "updated_at": "2026-12-22T06:15:39.082Z",
+  "parties": 33,
+  "cities": 32,
   "countries": 18,
   "places": [
     {
@@ -173,6 +173,20 @@
           "title": "Four Ways launch party hosted by Ana Maria",
           "url": "https://luma.com/book-5lcb",
           "invite_only": true
+        }
+      ]
+    },
+    {
+      "type": "city",
+      "city": "Naples",
+      "country": "Italy",
+      "lat": 40.8359,
+      "lng": 14.2488,
+      "parties": [
+        {
+          "title": "Four Ways launch party hosted by Group",
+          "url": "https://luma.com/book-ym8j",
+          "invite_only": false
         }
       ]
     },
